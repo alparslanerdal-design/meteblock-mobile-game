@@ -28,6 +28,6 @@
     <rect x="267" y="458" width="166" height="166" rx="36" fill="url(#smint)"/>
     <rect x="458" y="458" width="166" height="166" rx="36" fill="url(#ssky)"/>
   </g>
-  <text x="1366" y="1760" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="168" font-weight="900" fill="url(#stitle)">METEBLOCK</text>
+  <text x="1366" y="1760" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="168" font-weight="900" fill="url(#stitle)">MeteBlock</text>
   <text x="1366" y="1860" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="600" fill="#C4B5FD">Cozy Block Puzzle</text>
 </svg>

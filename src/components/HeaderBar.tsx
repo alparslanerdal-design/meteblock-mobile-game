@@ -170,7 +170,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
                 opacity: 0.7,
               }}
             >
-              METEBLOCK
+              MeteBlock
             </div>
           )}
         </div>

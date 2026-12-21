@@ -1,6 +1,6 @@
-# METEBLOCK — Yayınlama, Reklam & Banka Hesabı Bağlama Rehberi
+# MeteBlock — Yayınlama, Reklam & Banka Hesabı Bağlama Rehberi
 
-Bu rehber, **METEBLOCK** oyununu hem **Google Play Store** hem de **Apple App Store** üzerinde yayına almanız ve **reklam (AdMob) + oyun içi satın alma (IAP)** gelirlerini doğrudan **kendi banka hesabınıza** bağlamanız için gereken tüm adımları sırayla anlatır.
+Bu rehber, **MeteBlock** oyununu hem **Google Play Store** hem de **Apple App Store** üzerinde yayına almanız ve **reklam (AdMob) + oyun içi satın alma (IAP)** gelirlerini doğrudan **kendi banka hesabınıza** bağlamanız için gereken tüm adımları sırayla anlatır.
 
 > **Güvenlik Hatırlatması:** Banka IBAN/SWIFT bilgilerinizi, kimlik belgelerinizi ve ödeme şifrelerinizi hiçbir zaman üçüncü kişilerle veya sohbet pencerelerinde paylaşmayın. Tüm banka bağlantıları doğrudan Google ve Apple'ın resmi ödeme panellerinden yalnızca sizin tarafınızdan yapılır.
 

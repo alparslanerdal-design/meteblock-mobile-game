@@ -1,4 +1,4 @@
-# METEBLOCK — Cozy Block & Combo Puzzle (Android & iOS)
+# MeteBlock — Cozy Block & Combo Puzzle (Android & iOS)
 
 Relaxing, trend-aligned 8×8 block puzzle mobile game built with **React + TypeScript + Vite + Capacitor**, featuring full **Google AdMob** monetization and **Google Play / Apple StoreKit In-App Purchases (RevenueCat)**.
 

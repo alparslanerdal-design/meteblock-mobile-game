@@ -2,7 +2,7 @@ export type Lang = 'tr' | 'en';
 
 export const TRANSLATIONS = {
   tr: {
-    appName: 'METEBLOCK',
+    appName: 'MeteBlock',
     score: 'SKOR',
     best: 'REKOR',
     coins: 'Altın',
@@ -73,7 +73,7 @@ export const TRANSLATIONS = {
     toastNotEnoughCoins: 'Yeterli altın yok! Reklam izleyerek ücretsiz alabilirsin.',
   },
   en: {
-    appName: 'METEBLOCK',
+    appName: 'MeteBlock',
     score: 'SCORE',
     best: 'BEST',
     coins: 'Coins',

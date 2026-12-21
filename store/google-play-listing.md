@@ -1,14 +1,14 @@
 # Google Play Store — Mağaza Metinleri & ASO Paketi
 
 ## Türkçe (TR)
-- **Uygulama Adı (30 karakter):** `METEBLOCK: Blok Bulmaca`
+- **Uygulama Adı (30 karakter):** `MeteBlock: Blok Bulmaca`
 - **Kısa Açıklama (80 karakter):** `Zaman sınırı yok! Blokları yerleştir, satırları patlat, zihnini dinlendir.`
 - **Kategori:** Oyunlar → Bulmaca (Puzzle)
 - **İçerik Derecelendirmesi:** Herkes (PEGI 3 / Everyone)
 - **Fiyat:** Ücretsiz (Reklam içerir • Uygulama içi satın alımlar sunar)
 
 ### Uzun Açıklama (TR)
-Günün stresini atmak için tasarlanmış en akıcı ve rahatlatıcı blok bulmaca oyunu **METEBLOCK** ile tanış!
+Günün stresini atmak için tasarlanmış en akıcı ve rahatlatıcı blok bulmaca oyunu **MeteBlock** ile tanış!
 
 Zaman baskısı yok, karmaşık kurallar yok — sadece parlak blokları 8×8 tahtaya sürükle, yatay veya dikey satırları tamamla ve büyüleyici kombo patlamalarının keyfini çıkar!
 
@@ -25,11 +25,11 @@ Hemen indir ve kendi rekorunu kırmaya başla!
 ---
 
 ## English (EN-US)
-- **App Title (30 chars):** `METEBLOCK: Cozy Block Puzzle`
+- **App Title (30 chars):** `MeteBlock: Cozy Block Puzzle`
 - **Short Description (80 chars):** `No timer, zero stress! Drag glowing blocks, trigger combos & relax your mind.`
 
 ### Full Description (EN)
-Meet **METEBLOCK** — the smooth, cozy, zero-stress 8×8 block puzzle game designed to help you unwind anytime, anywhere.
+Meet **MeteBlock** — the smooth, cozy, zero-stress 8×8 block puzzle game designed to help you unwind anytime, anywhere.
 
 No countdown timers, no rush. Simply drag vibrant glowing blocks onto the board, clear rows and columns, and watch satisfying combos burst across the screen!
 

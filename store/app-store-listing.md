@@ -1,7 +1,7 @@
 # Apple App Store — Mağaza Metinleri & İnceleme Notları
 
 ## Metadata (TR & EN)
-- **Name (30 chars):** `METEBLOCK: Block Puzzle`
+- **Name (30 chars):** `MeteBlock: Block Puzzle`
 - **Subtitle (30 chars):** `Relaxing 8x8 Glow Block Game` / TR: `Rahatlatıcı Blok Bulmaca`
 - **Primary Category:** Games → Puzzle
 - **Secondary Category:** Games → Casual

@@ -2,7 +2,7 @@
 # Connect your GitHub repo at https://codemagic.io (500 free macOS build min/month)
 workflows:
   android-release:
-    name: METEBLOCK Android Release (.aab)
+    name: MeteBlock Android Release (.aab)
     instance_type: linux_x2
     environment:
       node: 20
@@ -22,7 +22,7 @@ workflows:
       - android/app/build/outputs/bundle/release/*.aab
 
   ios-release:
-    name: METEBLOCK iOS App Store Release (.ipa)
+    name: MeteBlock iOS App Store Release (.ipa)
     instance_type: mac_mini_m2
     integrations:
       app_store_connect: codemagic # Configure in Codemagic UI with your Apple Developer account
