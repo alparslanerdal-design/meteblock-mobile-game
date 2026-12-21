@@ -7,6 +7,7 @@ dist/
 .env
 .env.local
 .env.production
+PRIVATE_KEYSTORE_BACKUP/
 *.keystore
 *.jks
 *.p12
