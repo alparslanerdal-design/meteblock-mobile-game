@@ -7,6 +7,8 @@ workflows:
     environment:
       node: 20
       java: 17
+      vars:
+        VITE_USE_LIVE_ADS: "true"
     scripts:
       - name: Install & Build Web
         script: |
@@ -30,6 +32,8 @@ workflows:
       node: 20
       xcode: latest
       cocoapods: default
+      vars:
+        VITE_USE_LIVE_ADS: "true"
     scripts:
       - name: Install & Build Web
         script: |

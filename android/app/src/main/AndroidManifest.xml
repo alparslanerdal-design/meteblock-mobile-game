@@ -34,10 +34,10 @@
                 android:resource="@xml/file_paths"></meta-data>
         </provider>
     
-        <!-- Google AdMob App ID (replace with your live Android App ID before Play Store release) -->
+        <!-- Google AdMob App ID (Live - MeteBlock Android) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-1049009280453940~5379391430" />
     </application>
 
     <!-- Permissions -->

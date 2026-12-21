@@ -27,24 +27,24 @@ const GOOGLE_TEST_ADS = {
 export const ADMOB_IDS = {
   android: {
     banner: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_ANDROID_BANNER || GOOGLE_TEST_ADS.android.banner
+      ? import.meta.env.VITE_ADMOB_ANDROID_BANNER || 'ca-app-pub-1049009280453940/3952272464'
       : GOOGLE_TEST_ADS.android.banner,
     interstitial: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_ANDROID_INTERSTITIAL || GOOGLE_TEST_ADS.android.interstitial
+      ? import.meta.env.VITE_ADMOB_ANDROID_INTERSTITIAL || 'ca-app-pub-1049009280453940/5979670004'
       : GOOGLE_TEST_ADS.android.interstitial,
     rewarded: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_ANDROID_REWARDED || GOOGLE_TEST_ADS.android.rewarded
+      ? import.meta.env.VITE_ADMOB_ANDROID_REWARDED || 'ca-app-pub-1049009280453940/4613104672'
       : GOOGLE_TEST_ADS.android.rewarded,
   },
   ios: {
     banner: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_IOS_BANNER || GOOGLE_TEST_ADS.ios.banner
+      ? import.meta.env.VITE_ADMOB_IOS_BANNER || 'ca-app-pub-1049009280453940/7101179980'
       : GOOGLE_TEST_ADS.ios.banner,
     interstitial: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_IOS_INTERSTITIAL || GOOGLE_TEST_ADS.ios.interstitial
+      ? import.meta.env.VITE_ADMOB_IOS_INTERSTITIAL || 'ca-app-pub-1049009280453940/3321717072'
       : GOOGLE_TEST_ADS.ios.interstitial,
     rewarded: USE_LIVE_ADS
-      ? import.meta.env.VITE_ADMOB_IOS_REWARDED || GOOGLE_TEST_ADS.ios.rewarded
+      ? import.meta.env.VITE_ADMOB_IOS_REWARDED || 'ca-app-pub-1049009280453940/6909608298'
       : GOOGLE_TEST_ADS.ios.rewarded,
   },
 };

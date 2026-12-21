@@ -1,5 +1,1 @@
-# Google AdMob app-ads.txt
-# AdMob hesabınızı açtıktan sonra aşağıdaki pub-0000000000000000 kısmını
-# kendi AdMob Yayıncı Kimliğinizle (Publisher ID) değiştirip GitHub'a push edin!
-# Örnek: google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1049009280453940, DIRECT, f08c47fec0942fa0
