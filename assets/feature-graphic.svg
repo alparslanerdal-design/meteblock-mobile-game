@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130D2E"/>
+      <stop offset="55%" stop-color="#22134D"/>
+      <stop offset="100%" stop-color="#3B1668"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF7E9D"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDE047"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="100%" stop-color="#14B8A6"/></linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#fbg)"/>
+  <circle cx="760" cy="250" r="240" fill="#8B5CF6" fill-opacity="0.22"/>
+  <circle cx="230" cy="260" r="180" fill="#EC4899" fill-opacity="0.12"/>
+  <!-- Left Text -->
+  <text x="72" y="220" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="88" font-weight="900" fill="url(#titleGrad)" letter-spacing="-2">METEBLOCK</text>
+  <text x="76" y="276" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="600" fill="#DDD6FE">Relax. Match. Glow. Zero Stress Puzzle</text>
+  <rect x="76" y="314" width="248" height="52" rx="26" fill="#F59E0B"/>
+  <text x="200" y="348" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#1C1033">PLAY FREE • NO TIMER</text>
+  <!-- Right Block Cluster -->
+  <g transform="translate(610, 96)">
+    <rect x="0" y="0" width="308" height="308" rx="40" fill="#1A113B" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="4"/>
+    <rect x="24" y="24" width="76" height="76" rx="18" fill="url(#c1)"/>
+    <rect x="116" y="24" width="76" height="76" rx="18" fill="url(#c1)"/>
+    <rect x="208" y="24" width="76" height="76" rx="18" fill="url(#c2)"/>
+    <rect x="24" y="116" width="76" height="76" rx="18" fill="url(#c1)"/>
+    <rect x="116" y="116" width="76" height="76" rx="18" fill="url(#c3)"/>
+    <rect x="208" y="116" width="76" height="76" rx="18" fill="url(#c4)"/>
+    <rect x="24" y="208" width="76" height="76" rx="18" fill="url(#c2)"/>
+    <rect x="116" y="208" width="76" height="76" rx="18" fill="url(#c3)"/>
+    <rect x="208" y="208" width="76" height="76" rx="18" fill="url(#c4)"/>
+  </g>
+</svg>

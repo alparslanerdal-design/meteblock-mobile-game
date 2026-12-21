@@ -1,0 +1,43 @@
+name: Build iOS (macOS Cloud Runner)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-14
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build web assets
+        env:
+          VITE_USE_LIVE_ADS: ${{ secrets.VITE_USE_LIVE_ADS || 'false' }}
+          VITE_ADMOB_IOS_BANNER: ${{ secrets.VITE_ADMOB_IOS_BANNER }}
+          VITE_ADMOB_IOS_INTERSTITIAL: ${{ secrets.VITE_ADMOB_IOS_INTERSTITIAL }}
+          VITE_ADMOB_IOS_REWARDED: ${{ secrets.VITE_ADMOB_IOS_REWARDED }}
+          VITE_REVENUECAT_IOS_KEY: ${{ secrets.VITE_REVENUECAT_IOS_KEY }}
+          VITE_PRIVACY_POLICY_URL: ${{ secrets.VITE_PRIVACY_POLICY_URL }}
+        run: npm run build
+
+      - name: Sync Capacitor iOS
+        run: npx cap sync ios
+
+      - name: Build iOS Simulator Verification Archive
+        working-directory: ios/App
+        run: |
+          xcodebuild -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphonesimulator \
+            CODE_SIGNING_ALLOWED=NO \
+            build

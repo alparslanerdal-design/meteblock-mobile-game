@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2732 2732" width="2732" height="2732">
+  <defs>
+    <radialGradient id="sbg" cx="50%" cy="44%" r="60%">
+      <stop offset="0%" stop-color="#2D1B69"/>
+      <stop offset="55%" stop-color="#150E32"/>
+      <stop offset="100%" stop-color="#0B071C"/>
+    </radialGradient>
+    <linearGradient id="stitle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="scoral" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF7E9D"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient>
+    <linearGradient id="sgold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDE047"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+    <linearGradient id="smint" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="100%" stop-color="#14B8A6"/></linearGradient>
+    <linearGradient id="ssky" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient>
+  </defs>
+  <rect width="2732" height="2732" fill="url(#sbg)"/>
+  <g transform="translate(1016, 860)">
+    <rect x="0" y="0" width="700" height="700" rx="140" fill="#23194D" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="10"/>
+    <rect x="76" y="76" width="166" height="166" rx="36" fill="url(#scoral)"/>
+    <rect x="267" y="76" width="166" height="166" rx="36" fill="url(#scoral)"/>
+    <rect x="458" y="76" width="166" height="166" rx="36" fill="url(#sgold)"/>
+    <rect x="76" y="267" width="166" height="166" rx="36" fill="url(#scoral)"/>
+    <rect x="267" y="267" width="166" height="166" rx="36" fill="url(#smint)"/>
+    <rect x="458" y="267" width="166" height="166" rx="36" fill="url(#ssky)"/>
+    <rect x="76" y="458" width="166" height="166" rx="36" fill="url(#sgold)"/>
+    <rect x="267" y="458" width="166" height="166" rx="36" fill="url(#smint)"/>
+    <rect x="458" y="458" width="166" height="166" rx="36" fill="url(#ssky)"/>
+  </g>
+  <text x="1366" y="1760" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="168" font-weight="900" fill="url(#stitle)">METEBLOCK</text>
+  <text x="1366" y="1860" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="600" fill="#C4B5FD">Cozy Block Puzzle</text>
+</svg>

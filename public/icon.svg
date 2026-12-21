@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1445"/>
+      <stop offset="50%" stop-color="#150E32"/>
+      <stop offset="100%" stop-color="#2B1554"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#EC4899" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#150E32" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7E9D"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#09051A" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <circle cx="512" cy="500" r="460" fill="url(#glow)"/>
+  <!-- Subtle grid frame -->
+  <rect x="156" y="156" width="712" height="712" rx="92" fill="#23194D" fill-opacity="0.7" stroke="#6D58B8" stroke-opacity="0.35" stroke-width="8"/>
+  <!-- 3x3 glossy rounded puzzle tiles forming an iconic glowing cluster -->
+  <g filter="url(#shadow)">
+    <!-- Row 1: Coral L-piece top + Gold single -->
+    <rect x="206" y="206" width="184" height="184" rx="40" fill="url(#coral)"/>
+    <rect x="224" y="220" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <rect x="420" y="206" width="184" height="184" rx="40" fill="url(#coral)"/>
+    <rect x="438" y="220" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <rect x="634" y="206" width="184" height="184" rx="40" fill="url(#gold)"/>
+    <rect x="652" y="220" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.38"/>
+
+    <!-- Row 2: Coral stem + Mint + Sky -->
+    <rect x="206" y="420" width="184" height="184" rx="40" fill="url(#coral)"/>
+    <rect x="224" y="434" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <rect x="420" y="420" width="184" height="184" rx="40" fill="url(#mint)"/>
+    <rect x="438" y="434" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.35"/>
+
+    <rect x="634" y="420" width="184" height="184" rx="40" fill="url(#sky)"/>
+    <rect x="652" y="434" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.35"/>
+
+    <!-- Row 3: Violet + Mint + Sky -->
+    <rect x="206" y="634" width="184" height="184" rx="40" fill="url(#violet)"/>
+    <rect x="224" y="648" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <rect x="420" y="634" width="184" height="184" rx="40" fill="url(#mint)"/>
+    <rect x="438" y="648" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.35"/>
+
+    <rect x="634" y="634" width="184" height="184" rx="40" fill="url(#sky)"/>
+    <rect x="652" y="648" width="148" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.35"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M768 128 L780 164 L816 176 L780 188 L768 224 L756 188 L720 176 L756 164 Z" fill="#FDE047"/>
+  <path d="M180 820 L188 844 L212 852 L188 860 L180 884 L172 860 L148 852 L172 844 Z" fill="#5EEAD4" fill-opacity="0.9"/>
+</svg>

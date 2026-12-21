@@ -1,0 +1,50 @@
+# Codemagic Cloud Build Configuration (Zero-Mac iOS + Android Store Publishing!)
+# Connect your GitHub repo at https://codemagic.io (500 free macOS build min/month)
+workflows:
+  android-release:
+    name: METEBLOCK Android Release (.aab)
+    instance_type: linux_x2
+    environment:
+      node: 20
+      java: 17
+    scripts:
+      - name: Install & Build Web
+        script: |
+          npm ci
+          npm run build
+          npx cap sync android
+      - name: Build Release AAB
+        script: |
+          cd android
+          chmod +x gradlew
+          ./gradlew bundleRelease
+    artifacts:
+      - android/app/build/outputs/bundle/release/*.aab
+
+  ios-release:
+    name: METEBLOCK iOS App Store Release (.ipa)
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic # Configure in Codemagic UI with your Apple Developer account
+    environment:
+      node: 20
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Install & Build Web
+        script: |
+          npm ci
+          npm run build
+          npx cap sync ios
+      - name: Build Signed IPA
+        script: |
+          xcode-project use-profiles
+          xcode-project build-ipa \
+            --workspace "ios/App/App.xcworkspace" \
+            --scheme "App"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

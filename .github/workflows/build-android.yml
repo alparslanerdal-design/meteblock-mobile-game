@@ -1,0 +1,61 @@
+name: Build Android (APK & AAB)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build web assets
+        env:
+          VITE_USE_LIVE_ADS: ${{ secrets.VITE_USE_LIVE_ADS || 'false' }}
+          VITE_ADMOB_ANDROID_BANNER: ${{ secrets.VITE_ADMOB_ANDROID_BANNER }}
+          VITE_ADMOB_ANDROID_INTERSTITIAL: ${{ secrets.VITE_ADMOB_ANDROID_INTERSTITIAL }}
+          VITE_ADMOB_ANDROID_REWARDED: ${{ secrets.VITE_ADMOB_ANDROID_REWARDED }}
+          VITE_REVENUECAT_ANDROID_KEY: ${{ secrets.VITE_REVENUECAT_ANDROID_KEY }}
+          VITE_PRIVACY_POLICY_URL: ${{ secrets.VITE_PRIVACY_POLICY_URL }}
+        run: npm run build
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
+
+      - name: Make Gradle wrapper executable
+        working-directory: android
+        run: chmod +x gradlew
+
+      - name: Build Debug APK (for instant phone testing)
+        working-directory: android
+        run: ./gradlew assembleDebug
+
+      - name: Build Release AAB (for Google Play Console)
+        working-directory: android
+        run: ./gradlew bundleRelease
+
+      - name: Upload Android Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: meteblock-android-builds
+          path: |
+            android/app/build/outputs/apk/debug/app-debug.apk
+            android/app/build/outputs/bundle/release/app-release.aab

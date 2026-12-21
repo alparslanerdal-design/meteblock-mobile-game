@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">METEBLOCK</string>
+    <string name="title_activity_main">METEBLOCK</string>
+    <string name="package_name">com.meteblock.puzzle</string>
+    <string name="custom_url_scheme">com.meteblock.puzzle</string>
+</resources>

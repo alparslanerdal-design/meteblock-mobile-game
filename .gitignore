@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets (NEVER commit real keys!)
+.env
+.env.local
+.env.production
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+play-store-service-account.json
+
+# Native build outputs
+android/app/build/
+android/.gradle/
+android/local.properties
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
